@@ -1,0 +1,4 @@
+#!/bin/sh
+# Run LinShot straight from the source tree.
+HERE="$(cd "$(dirname "$(readlink -f "$0")")/.." && pwd)"
+exec env PYTHONPATH="$HERE${PYTHONPATH:+:$PYTHONPATH}" python3 -m linshot "$@"
