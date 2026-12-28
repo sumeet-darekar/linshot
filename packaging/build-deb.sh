@@ -27,6 +27,7 @@ install -m 644 "$HERE"/linshot/*.py "$ROOT/usr/lib/python3/dist-packages/linshot
 install -m 644 "$HERE/data/linshot.svg" \
                "$ROOT/usr/share/icons/hicolor/scalable/apps/$APP_ID.svg"
 install -m 644 "$HERE/README.md" "$ROOT/usr/share/doc/linshot/README.md"
+install -m 644 "$HERE/LICENSE" "$ROOT/usr/share/doc/linshot/copyright"
 
 cat > "$ROOT/usr/bin/linshot" <<'EOF'
 #!/bin/sh

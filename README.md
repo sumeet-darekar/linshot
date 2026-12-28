@@ -233,3 +233,7 @@ a moment (it owns the clipboard). While developing, run
 
 `session.py` never touches GTK, so the whole editor can be driven and rendered
 without a display, which is how the tests work.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
